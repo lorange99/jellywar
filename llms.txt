@@ -5,12 +5,13 @@
 - Play: https://www.thejellywar.com/
 - About, features and FAQ: https://www.thejellywar.com/about/
 - Creator: lorange99, https://www.youtube.com/@lorange99
+- Discord server: https://discord.gg/faeetX4uRM
 - The original game: JellyGo!, https://www.friv.com/z/games/jellygo/game.html
 
 ## Facts
 
 - Genre: real-time strategy, casual. Click your house, click another: half its jellies fly there; send more than a house holds to take it.
-- 8 chapters (City, Suburbs, Outbounds, Back to Zero, Lostlands, the World Below, the Age of Wind, the Abyss), 143 story battles and 57 bonus battles.
+- 9 chapters (City, Suburbs, Outbounds, Back to Zero, Lostlands, the World Below, the Age of Wind, the Abyss, the Underworld), more than 200 story and bonus battles.
 - Bosses: the Landlord, the Factory Owner, the Tentacle Landlord, the Error, the Castle.
 - Units: Huts, Forts, Labs (Freeze, Weaken, Capture, Ray of Death), Wizards, Ninjas, PreUnits.
 - Online Versus, co-op and rooms for 2 to 6 players; a Sandbox map editor with community maps; Retro mode in a JellyGo!-style look; replays, leaderboards, achievements.
